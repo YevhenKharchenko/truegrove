@@ -5,81 +5,96 @@
 
 .locations-bg-wrapper {
   padding-top: 48px;
-  padding-bottom: 48px;
+  padding-bottom: 304px;
   margin-left: auto;
   margin-right: auto;
   max-width: 375px;
+  background-image: url(../img/locations/locations-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
 
   @include media(desktop) {
-    padding-top: 100px;
+    padding-top: 112px;
     padding-bottom: 100px;
     max-width: 1440px;
+    background-image: url(../img/locations/locations-bg-desk.jpg);
   }
 }
 
 .locations-container {
-  padding: 0;
-
-  @include media(desktop) {
-  }
-}
-
-.locations-title-wrapper {
-  padding: 0 16px;
-  margin-bottom: 32px;
+  padding: 0 10px;
 
   @include media(desktop) {
     padding: 0 100px;
-    margin-bottom: 72px;
-  }
-}
-
-.locations-subtitle {
-  margin-bottom: 0;
-
-  @include media(desktop) {
-    max-width: 631px;
-    margin-left: auto;
-    margin-right: auto;
   }
 }
 
 .locations-content-wrapper {
-  background: #fbbf24;
-  border-radius: 48px;
-  padding: 24px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-
   @include media(desktop) {
-    flex-direction: row;
-    align-items: center;
-    gap: 48px;
-    max-width: max-content;
-    margin-left: auto;
-    margin-right: auto;
   }
 }
 
-.locations-text {
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 400;
-  font-size: 16px;
-  line-height: 1.5;
-  color: #56200b;
-
-  @include media(desktop) {
-    max-width: 364px;
-  }
-}
-
-.locations-img {
+.locations-title {
+  max-width: 319px;
   margin-left: auto;
   margin-right: auto;
+  margin-bottom: 44px;
 
   @include media(desktop) {
-    min-width: 426px;
-    margin: 0;
+    max-width: max-content;
+    margin-bottom: 60px;
+  }
+}
+
+.locations-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+
+  @include media(desktop) {
+  }
+}
+
+.locations-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  &:nth-child(7) {
+    .locations-item-text {
+      color: #ede6d8;
+    }
+  }
+
+  @include media(desktop) {
+  }
+}
+
+.locations-item-text {
+  font-family: 'Sora', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.625;
+  text-align: center;
+  color: #edd4ff;
+
+  @include media(desktop) {
+  }
+}
+
+.locations-icon {
+  min-width: 24px;
+
+  @include media(desktop) {
+  }
+}
+
+.locations-br {
+  display: none;
+
+  @include media(desktop) {
+    display: block;
   }
 }

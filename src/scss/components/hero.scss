@@ -4,17 +4,19 @@
 }
 
 .hero-bg-wrapper {
-  padding-top: 284px;
+  padding-top: 300px;
+  padding-bottom: 240px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
   background-image: url(../img/hero/hero-bg-mob.jpg);
   background-repeat: no-repeat;
-  background-position: top center;
+  background-position: bottom center;
   background-size: auto;
 
   @include media(desktop) {
-    padding-top: 456px;
+    padding-top: 403px;
+    padding-bottom: 327px;
     max-width: 1440px;
     background-image: url(../img/hero/hero-bg-desk.jpg);
   }
@@ -24,6 +26,7 @@
   padding: 0;
 
   @include media(desktop) {
+    padding: 0 100px;
   }
 }
 
@@ -33,59 +36,42 @@
 }
 
 .hero-text-wrapper {
-  padding: 0 16px;
-  margin-bottom: 190px;
+  backdrop-filter: blur(4px);
+  background: rgba(22, 0, 52, 0.6);
+  padding: 32px 16px;
 
   @include media(desktop) {
-    padding: 0 100px;
-    margin-bottom: 184px;
+    padding: 32px;
   }
 }
 
 .hero-main-title {
-  font-family: 'Fredoka One', sans-serif;
-  font-weight: 400;
-  font-size: 48px;
-  line-height: 1.08333;
-  text-align: center;
-  color: #eb4b31;
-  margin-bottom: 48px;
-
-  @include media(desktop) {
-    font-size: 64px;
-    line-height: 1.125;
-    max-width: 735px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-.hero-cta-link {
-  background: #4cb499;
-  border-radius: 50px;
-  padding: 13px 51px;
-  font-family: 'Nunito Sans', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
-  font-size: 18px;
-  line-height: 1.22222;
-  color: #fffffd;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  font-size: 64px;
+  line-height: 1.09375;
+  text-align: center;
+  color: #ede6d8;
+  margin-bottom: 16px;
 
   @include media(desktop) {
-    max-width: max-content;
-    margin-left: auto;
-    margin-right: auto;
   }
 }
 
-.hero-bottom-wrapper {
-  background: rgba(255, 255, 255, 0.12);
-  padding: 24px 12px;
+.hero-text {
+  font-family: 'Sora', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.625;
+  text-align: center;
+  color: #edd4ff;
+  max-width: 299px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 16px;
 
   @include media(desktop) {
-    padding: 19px 12px;
+    max-width: 549px;
   }
 }
 
@@ -93,11 +79,9 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 16px;
 
   @include media(desktop) {
-    flex-direction: row;
-    justify-content: center;
   }
 }
 
@@ -107,23 +91,34 @@
   justify-content: center;
   gap: 12px;
 
+  &:last-child {
+    .hero-item-text {
+      max-width: 205px;
+
+      @include media(desktop) {
+        max-width: max-content;
+      }
+    }
+  }
+
   @include media(desktop) {
   }
 }
 
 .hero-item-text {
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 500;
-  font-size: 20px;
-  line-height: 1.7;
-  color: #fffffd;
+  font-family: 'Sora', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.625;
+  text-align: center;
+  color: #edd4ff;
 
   @include media(desktop) {
   }
 }
 
-.hero-star-img {
-  min-width: 18px;
+.star-icon {
+  min-width: 24px;
 
   @include media(desktop) {
   }
